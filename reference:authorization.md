@@ -7,6 +7,7 @@ After successful authentication and authorization the user-agent will be redirec
 | Name | Required | Value |
 | --- | --- | --- |
 | client_id | Yes | The id of your registered client |
+| scope | Yes | The scopes to request as a string, separated by whitespace |
 | response_type | Yes | `code` |
 | redirect_uri | Yes | A registered URI for callback |
 | state | Yes | An opaque value to be included in the response for verification |
