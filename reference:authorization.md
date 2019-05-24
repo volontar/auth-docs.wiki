@@ -32,10 +32,10 @@ Exchange the retrieved `authorization_code` for an `access_token` and a `refresh
 #### Example response  
 ```json
 {
-"accessToken":"1bd253529c832a80cf5c23c8ecbbe7ba8ec05d0a",
-"accessTokenExpiresAt":"2019-05-24T16:24:09.014Z",
-"refreshToken":"2f3c523a845390a20b84513978aa08d4d6c7fae5",
-"refreshTokenExpiresAt":"2019-05-24T15:24:39.014Z",
+"access_token":"1bd253529c832a80cf5c23c8ecbbe7ba8ec05d0a",
+"access_token_expires_at":"2019-05-24T16:24:09.014Z",
+"refresh_token":"2f3c523a845390a20b84513978aa08d4d6c7fae5",
+"refresh_token_expires_at":"2019-05-24T15:24:39.014Z",
 "scope":"openid"
 }
 ```
