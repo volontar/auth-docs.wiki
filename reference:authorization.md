@@ -16,7 +16,7 @@ After successful authentication and authorization the user-agent will be redirec
 
 ### POST `/oauth/token`
 
-Exchange the retrieved `authorization_code` with an `access_token` and a `refresh_token`.
+Exchange the retrieved `authorization_code` for an `access_token` and a `refresh_token`.
 
 #### Headers
 | Name | Required | Value |
