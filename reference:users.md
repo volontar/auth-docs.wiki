@@ -13,6 +13,9 @@ Get a list of all users
 Create one or multiple new users
 
 #### Headers
+| Name | Required | Value |
+| --- | --- | --- |
+| Content-Type | Yes | `application/json` |
 
 #### Body
 The body can be either a single object or an array of objects of the following format:
