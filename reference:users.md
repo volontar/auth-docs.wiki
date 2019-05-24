@@ -17,7 +17,7 @@ Create one or multiple new users
 #### Body
 The body can be either a single object or an array of objects of the following format:
 
-```json
+```javascript
 [
  {
   "first_name": "John", // A string, max 50 characters long
