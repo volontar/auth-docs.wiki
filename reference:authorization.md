@@ -12,11 +12,16 @@ After successful authentication and authorization the user-agent will be redirec
 | redirect_uri | Yes | A registered URI for callback |
 | state | Yes | An opaque value to be included in the response for verification |
 
+***
 
 ### POST `/oauth/token`
 
 Exchange the retrieved `authorization_code` with an `access_token` and a `refresh_token`.
-All body data should be form-encoded.
+
+#### Headers
+| Name | Required | Value |
+| --- | --- | --- |
+| Content-Type | Yes | `application/x-www-form-urlencoded` |
 
 #### Body
 | Name | Required | Value |
@@ -25,7 +30,6 @@ All body data should be form-encoded.
 | client_id | Yes | The client's id |
 | client_secret | Yes | The client's secret value |
 | grant_type | Yes | The string `authorization_code` |
-| state | Yes | An opaque value to be included in the response for verification |
 
 #### Example response  
 ```json
@@ -37,7 +41,3 @@ All body data should be form-encoded.
 "scope":"openid"
 }
 ```
-
-***
-
-_Additional content will be added to this page shortly_
