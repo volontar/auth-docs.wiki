@@ -1,4 +1,4 @@
-### GET `/oauth/authorize`
+## GET `/oauth/authorize`
 
 Upon authorization the user-agent should be redirected to this endpoint with the required query parameters.  
 After successful authentication and authorization the user-agent will be redirected back to the provided `redirect_uri`.
@@ -12,9 +12,7 @@ After successful authentication and authorization the user-agent will be redirec
 | redirect_uri | Yes | A registered URI for callback |
 | state | Yes | An opaque value to be included in the response for verification |
 
-***
-
-### POST `/oauth/token`
+## POST `/oauth/token`
 
 Exchange the retrieved `authorization_code` for an `access_token` and a `refresh_token`.
 
