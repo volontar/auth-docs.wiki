@@ -1,4 +1,5 @@
 ## Getting started
+* [Getting started](https://github.com/volontar/auth-docs/wiki/Getting_started)
 * [Authorization](https://github.com/volontar/auth-docs/wiki/Authorization)
 
 ## Reference
